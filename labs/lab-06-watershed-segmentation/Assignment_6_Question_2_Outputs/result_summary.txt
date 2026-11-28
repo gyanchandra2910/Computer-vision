@@ -1,0 +1,13 @@
+Assignment 6 - Question 2: Coin Counting Comparison
+
+Non-overlapping coins
+  Known count: 12
+  Raw blobs before Watershed: 12
+  Final detected count: 12
+  Absolute error: 0
+
+Overlapping coins
+  Known count: 12
+  Raw blobs before Watershed: 4
+  Final detected count: 12
+  Absolute error: 0

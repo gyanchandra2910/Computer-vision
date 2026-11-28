@@ -1,0 +1,3 @@
+condition,known_count,raw_blobs_before_watershed,watershed_seeds,final_detected_count,absolute_error
+Non-overlapping coins,12,12,12,12,0
+Overlapping coins,12,4,12,12,0
