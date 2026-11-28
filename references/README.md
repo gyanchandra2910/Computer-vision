@@ -2,8 +2,8 @@
 
 ## Textbooks
 
-- Rafael C. Gonzalez and Richard E. Woods, *Digital Image Processing*. [Pearson](https://www.pearson.com/en-us/subject-catalog/p/digital-image-processing/P200000003224/9780133356779)
-- Richard Hartley and Andrew Zisserman, *Multiple View Geometry in Computer Vision*. [Authors’ companion site and sample chapters](https://www.robots.ox.ac.uk/~vgg/hzbook/)
+- Rafael C. Gonzalez and Richard E. Woods. [Digital Image Processing (PDF)](books/digital-image-processing-gonzalez-woods.pdf) · [Pearson](https://www.pearson.com/en-us/subject-catalog/p/digital-image-processing/P200000003224/9780133356779)
+- Richard Hartley and Andrew Zisserman. [Multiple View Geometry in Computer Vision (PDF)](books/multiple-view-geometry-hartley-zisserman.pdf) · [Authors’ companion site](https://www.robots.ox.ac.uk/~vgg/hzbook/)
 
 ## Lab datasets
 

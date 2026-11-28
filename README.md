@@ -35,5 +35,5 @@ Lab 01 uses the Google Colab webcam API. Labs 10 and 11 have their own requireme
 ## Study materials
 
 - [Study notes and worked examples](notes/)
-- [Lecture topic index](slides/)
-- [Textbooks and dataset sources](references/)
+- [Lecture slides and revision packs](slides/)
+- [Textbook PDFs and dataset sources](references/)
