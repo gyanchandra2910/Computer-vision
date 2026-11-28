@@ -7,4 +7,4 @@ Both notebooks rectify a photographed A4 sheet, find foreground markers, apply m
 
 Open the notebooks in this directory to use the sample inputs in [images](images/). For Colab, upload the relevant input JPEGs to the notebook's working directory.
 
-The [coin comparison summary](Assignment_6_Question_2_Outputs/comparison_summary.csv) reports the counts. The [overlapping-coin result](Assignment_6_Question_2_Outputs/overlapping_coins/06_connected_components_labeled.png) shows the labeled regions.
+The [coin comparison summary](results/comparison_summary.csv) reports the counts. The [overlapping-coin result](results/overlapping_coins/06_connected_components_labeled.png) shows the labeled regions.
